@@ -1,0 +1,221 @@
+VulnID,Title,Severity,Department,AssetType,ControlMapping,DiscoveredDate,RemediatedDate,Status,SLA_Days,DaysToRemediate,SLA_Breached
+VULN-1000,Missing Security Patch - OS,Critical,Customer Support,Web Application,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2025-11-27,2025-12-03,Remediated,7,6,No
+VULN-1001,Unencrypted Data at Rest,Critical,Sales & Marketing,Database,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-07,2026-07-21,Remediated,7,14,Yes
+VULN-1002,Unencrypted Data at Rest,Medium,Product Engineering,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-10-14,2025-11-10,Remediated,60,27,No
+VULN-1003,Default Credentials in Use,Low,HR,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-02-20,2026-04-16,Remediated,90,55,No
+VULN-1004,Default Credentials in Use,Low,HR,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-19,2026-04-23,Remediated,90,94,Yes
+VULN-1005,SQL Injection Vulnerability,Low,IT Infrastructure,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-02-13,,Open,90,,Yes
+VULN-1006,Cross-Site Scripting (XSS),Medium,HR,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-10,,Open,60,,Yes
+VULN-1007,Missing Security Patch - OS,Medium,Finance,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-07,2026-01-26,Remediated,60,19,No
+VULN-1008,Default Credentials in Use,High,Finance,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-13,2026-04-25,Remediated,30,12,No
+VULN-1009,SQL Injection Vulnerability,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-14,2026-04-21,Remediated,60,66,Yes
+VULN-1010,SQL Injection Vulnerability,Medium,Finance,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-23,2026-02-06,Remediated,60,45,No
+VULN-1011,Unencrypted Data at Rest,Low,IT Infrastructure,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-03-16,,Open,90,,Yes
+VULN-1012,Unpatched Third-Party Library,High,HR,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-24,2026-05-23,Remediated,30,29,No
+VULN-1013,Outdated Software Version,Medium,Finance,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-06-13,,Open,60,,No
+VULN-1014,Missing MFA on Admin Account,High,Sales & Marketing,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-11,2025-12-30,Remediated,30,19,No
+VULN-1015,SQL Injection Vulnerability,High,Product Engineering,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-04,,Open,30,,Yes
+VULN-1016,Cross-Site Scripting (XSS),Low,IT Infrastructure,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-10-25,2026-02-06,Remediated,90,104,Yes
+VULN-1017,Missing Endpoint Protection,Medium,IT Infrastructure,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-14,2026-05-20,Remediated,60,36,No
+VULN-1018,Default Credentials in Use,Medium,IT Infrastructure,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-28,2026-01-09,Remediated,60,42,No
+VULN-1019,Open Port - Unnecessary Service,High,Sales & Marketing,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-11,2026-06-04,Remediated,30,24,No
+VULN-1020,Open Port - Unnecessary Service,Low,Customer Support,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-06-17,,Open,90,,No
+VULN-1021,SQL Injection Vulnerability,High,Sales & Marketing,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-01-10,,Open,30,,Yes
+VULN-1022,Missing Endpoint Protection,High,HR,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-08-03,,Open,30,,No
+VULN-1023,Missing Endpoint Protection,High,IT Infrastructure,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-30,2025-12-15,Remediated,30,46,Yes
+VULN-1024,SQL Injection Vulnerability,High,Sales & Marketing,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-04,2025-12-13,Remediated,30,9,No
+VULN-1025,Unpatched Third-Party Library,Low,Finance,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-17,,Open,90,,Yes
+VULN-1026,SQL Injection Vulnerability,Medium,Product Engineering,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-09,2026-05-06,Remediated,60,58,No
+VULN-1027,Cross-Site Scripting (XSS),High,Finance,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-04,2026-02-12,Remediated,30,8,No
+VULN-1028,Missing Endpoint Protection,Medium,HR,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-06,2026-01-07,Remediated,60,62,Yes
+VULN-1029,Unpatched Third-Party Library,High,Sales & Marketing,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-21,2026-06-26,Remediated,30,5,No
+VULN-1030,Missing Security Patch - OS,High,Customer Support,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-31,2026-06-04,Remediated,30,4,No
+VULN-1031,Misconfigured Firewall Rule,Medium,Customer Support,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-31,2026-05-14,Remediated,60,44,No
+VULN-1032,Unencrypted Data at Rest,Medium,Finance,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-01,2025-11-17,Remediated,60,16,No
+VULN-1033,Expired SSL Certificate,High,IT Infrastructure,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-18,2026-06-15,Remediated,30,28,No
+VULN-1034,Missing Security Patch - OS,Critical,Finance,Laptop,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-09,2026-07-10,Remediated,7,1,No
+VULN-1035,Weak Password Policy,Medium,Product Engineering,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-27,2026-05-01,Remediated,60,4,No
+VULN-1036,Outdated Software Version,High,HR,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-18,,Open,30,,Yes
+VULN-1037,Outdated TLS Version,Medium,Sales & Marketing,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-12,2026-07-26,Remediated,60,14,No
+VULN-1038,SQL Injection Vulnerability,Critical,Sales & Marketing,Laptop,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-05,2026-07-28,Remediated,7,23,Yes
+VULN-1039,Missing Security Patch - OS,Low,Customer Support,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-10-30,2026-01-15,Remediated,90,77,No
+VULN-1040,Unencrypted Data at Rest,High,Sales & Marketing,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-25,,Open,30,,Yes
+VULN-1041,Default Credentials in Use,Medium,HR,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-10-21,2025-11-24,Remediated,60,34,No
+VULN-1042,Outdated Software Version,High,HR,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-03-10,2026-03-20,Remediated,30,10,No
+VULN-1043,Missing Security Patch - OS,Medium,IT Infrastructure,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-10-05,,Open,60,,Yes
+VULN-1044,Expired SSL Certificate,Medium,Finance,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-18,2026-01-23,Remediated,60,5,No
+VULN-1045,Unpatched Third-Party Library,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-23,,Open,30,,Yes
+VULN-1046,Open Port - Unnecessary Service,Critical,Customer Support,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-06-28,,Open,7,,Yes
+VULN-1047,Unpatched Third-Party Library,High,Sales & Marketing,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-08,,Open,30,,Yes
+VULN-1048,Misconfigured Firewall Rule,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-17,2026-03-11,Remediated,30,22,No
+VULN-1049,Outdated TLS Version,High,IT Infrastructure,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-08,,Open,30,,Yes
+VULN-1050,Misconfigured Firewall Rule,Low,HR,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-05,2026-05-22,Remediated,90,17,No
+VULN-1051,Expired SSL Certificate,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-05-15,2026-07-17,Remediated,60,63,Yes
+VULN-1052,Weak Password Policy,Critical,IT Infrastructure,Network Device,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-07,2026-07-11,Remediated,7,4,No
+VULN-1053,Missing Endpoint Protection,Low,IT Infrastructure,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-05,,Open,90,,Yes
+VULN-1054,Expired SSL Certificate,Medium,Product Engineering,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-16,2026-02-21,Remediated,60,36,No
+VULN-1055,Expired SSL Certificate,Low,Product Engineering,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-12-19,2026-03-25,Remediated,90,96,Yes
+VULN-1056,Misconfigured Firewall Rule,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-31,2026-02-21,Remediated,60,52,No
+VULN-1057,Missing Endpoint Protection,High,Product Engineering,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-14,2026-02-16,Remediated,30,2,No
+VULN-1058,Unencrypted Data at Rest,Low,IT Infrastructure,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-11,2026-02-10,Remediated,90,30,No
+VULN-1059,Default Credentials in Use,Medium,Customer Support,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-07,2026-03-17,Remediated,60,69,Yes
+VULN-1060,Default Credentials in Use,Medium,IT Infrastructure,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-23,,Open,60,,Yes
+VULN-1061,Open Port - Unnecessary Service,High,IT Infrastructure,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-11,,Open,30,,Yes
+VULN-1062,Default Credentials in Use,Medium,Product Engineering,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-08-02,,Open,60,,No
+VULN-1063,Unencrypted Data at Rest,High,HR,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-19,,Open,30,,Yes
+VULN-1064,SQL Injection Vulnerability,Critical,Customer Support,Web Application,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-12,,Open,7,,Yes
+VULN-1065,Cross-Site Scripting (XSS),Medium,HR,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-09,2026-01-31,Remediated,60,22,No
+VULN-1066,Default Credentials in Use,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-03,2025-12-30,Remediated,60,27,No
+VULN-1067,Misconfigured Firewall Rule,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-01,2026-03-26,Remediated,60,25,No
+VULN-1068,Unencrypted Data at Rest,High,Product Engineering,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-07-19,,Open,30,,No
+VULN-1069,Excessive User Permissions,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-14,2026-04-14,Remediated,60,31,No
+VULN-1070,Missing Endpoint Protection,High,Finance,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-13,2025-11-16,Remediated,30,3,No
+VULN-1071,Outdated Software Version,High,Sales & Marketing,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-03-08,2026-04-15,Remediated,30,38,Yes
+VULN-1072,Missing MFA on Admin Account,Medium,Product Engineering,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-05-22,2026-07-06,Remediated,60,45,No
+VULN-1073,Excessive User Permissions,High,IT Infrastructure,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-02,2026-03-02,Remediated,30,28,No
+VULN-1074,SQL Injection Vulnerability,High,Product Engineering,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-01-21,,Open,30,,Yes
+VULN-1075,Outdated Software Version,High,Finance,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-07-13,,Open,30,,No
+VULN-1076,Cross-Site Scripting (XSS),Low,Customer Support,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-06-29,,Open,90,,No
+VULN-1077,Outdated Software Version,Low,HR,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-07,2026-07-07,Remediated,90,61,No
+VULN-1078,Outdated Software Version,Low,IT Infrastructure,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-02-19,2026-03-27,Remediated,90,36,No
+VULN-1079,Weak Password Policy,High,Finance,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-24,2026-02-27,Remediated,30,3,No
+VULN-1080,Default Credentials in Use,Medium,Sales & Marketing,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-15,2026-06-28,Remediated,60,74,Yes
+VULN-1081,Missing MFA on Admin Account,Critical,Sales & Marketing,Web Application,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-01,,Open,7,,Yes
+VULN-1082,Missing MFA on Admin Account,Low,Product Engineering,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-10-11,,Open,90,,Yes
+VULN-1083,Missing MFA on Admin Account,High,Sales & Marketing,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-03-30,2026-04-26,Remediated,30,27,No
+VULN-1084,Outdated Software Version,Low,Finance,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-07-07,,Open,90,,No
+VULN-1085,Missing MFA on Admin Account,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-05-12,2026-07-03,Remediated,60,52,No
+VULN-1086,SQL Injection Vulnerability,Low,IT Infrastructure,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-28,,Open,90,,No
+VULN-1087,Missing Endpoint Protection,Medium,Product Engineering,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-31,2026-08-09,Remediated,60,9,No
+VULN-1088,Excessive User Permissions,High,Product Engineering,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-26,2025-11-06,Remediated,30,11,No
+VULN-1089,Outdated TLS Version,High,HR,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-04,2026-06-21,Remediated,30,48,Yes
+VULN-1090,Unencrypted Data at Rest,Low,IT Infrastructure,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-11-05,2025-12-07,Remediated,90,32,No
+VULN-1091,Outdated Software Version,High,Customer Support,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-18,2026-01-24,Remediated,30,37,Yes
+VULN-1092,Excessive User Permissions,High,Finance,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-07,2026-04-11,Remediated,30,4,No
+VULN-1093,Cross-Site Scripting (XSS),Medium,Customer Support,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-25,,Open,60,,Yes
+VULN-1094,Unencrypted Data at Rest,Low,IT Infrastructure,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-22,2026-07-12,Remediated,90,81,No
+VULN-1095,Excessive User Permissions,Low,IT Infrastructure,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-03-04,2026-06-21,Remediated,90,109,Yes
+VULN-1096,Outdated TLS Version,Medium,Product Engineering,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-06-30,2026-07-22,Remediated,60,22,No
+VULN-1097,Unpatched Third-Party Library,Medium,Finance,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-24,2025-12-24,Remediated,60,30,No
+VULN-1098,Open Port - Unnecessary Service,Medium,Sales & Marketing,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-30,,Open,60,,Yes
+VULN-1099,Cross-Site Scripting (XSS),Medium,HR,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-06-05,,Open,60,,Yes
+VULN-1100,Excessive User Permissions,Low,Product Engineering,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-02-03,2026-03-07,Remediated,90,32,No
+VULN-1101,Unencrypted Data at Rest,High,HR,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-04-13,2026-04-29,Remediated,30,16,No
+VULN-1102,Outdated TLS Version,High,Sales & Marketing,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-03-24,2026-04-11,Remediated,30,18,No
+VULN-1103,Unpatched Third-Party Library,High,Product Engineering,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-13,2025-11-21,Remediated,30,8,No
+VULN-1104,Unpatched Third-Party Library,Medium,Finance,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-06-09,2026-07-05,Remediated,60,26,No
+VULN-1105,SQL Injection Vulnerability,Medium,HR,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-25,,Open,60,,No
+VULN-1106,Default Credentials in Use,High,IT Infrastructure,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-21,2026-06-27,Remediated,30,37,Yes
+VULN-1107,Open Port - Unnecessary Service,Low,Customer Support,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-07-02,,Open,90,,No
+VULN-1108,Missing Endpoint Protection,Medium,Finance,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-06-26,,Open,60,,No
+VULN-1109,Open Port - Unnecessary Service,Medium,IT Infrastructure,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-25,2026-02-03,Remediated,60,9,No
+VULN-1110,Misconfigured Firewall Rule,High,Product Engineering,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-07-11,,Open,30,,No
+VULN-1111,Outdated TLS Version,Medium,HR,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-10-07,2025-10-19,Remediated,60,12,No
+VULN-1112,Weak Password Policy,Low,Finance,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-11-28,2026-02-28,Remediated,90,92,Yes
+VULN-1113,Cross-Site Scripting (XSS),Critical,Sales & Marketing,Database,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-03-05,2026-03-09,Remediated,7,4,No
+VULN-1114,Missing Endpoint Protection,Low,Sales & Marketing,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-24,2026-03-04,Remediated,90,39,No
+VULN-1115,Excessive User Permissions,Medium,Finance,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-06,2026-03-13,Remediated,60,7,No
+VULN-1116,Missing Security Patch - OS,High,Finance,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-01-17,2026-02-04,Remediated,30,18,No
+VULN-1117,Open Port - Unnecessary Service,Medium,Customer Support,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-28,2026-05-13,Remediated,60,15,No
+VULN-1118,Cross-Site Scripting (XSS),Critical,Customer Support,Laptop,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-21,2026-05-27,Remediated,7,6,No
+VULN-1119,Missing Endpoint Protection,High,Finance,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-06,2026-06-14,Remediated,30,39,Yes
+VULN-1120,Expired SSL Certificate,High,HR,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-31,2025-11-19,Remediated,30,19,No
+VULN-1121,SQL Injection Vulnerability,Medium,Sales & Marketing,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-03,2025-12-21,Remediated,60,18,No
+VULN-1122,Cross-Site Scripting (XSS),Critical,HR,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-13,2026-05-16,Remediated,7,3,No
+VULN-1123,Outdated TLS Version,High,Customer Support,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-16,2025-12-05,Remediated,30,19,No
+VULN-1124,Outdated Software Version,Critical,Sales & Marketing,Web Application,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-23,,Open,7,,Yes
+VULN-1125,Missing Endpoint Protection,Low,Product Engineering,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-15,2026-08-05,Remediated,90,82,No
+VULN-1126,Weak Password Policy,High,HR,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-05-29,2026-06-26,Remediated,30,28,No
+VULN-1127,Missing Endpoint Protection,High,Sales & Marketing,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-11,,Open,30,,Yes
+VULN-1128,Missing Endpoint Protection,Critical,Sales & Marketing,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-21,2026-06-10,Remediated,7,20,Yes
+VULN-1129,Excessive User Permissions,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-05,,Open,60,,No
+VULN-1130,Outdated Software Version,Low,Customer Support,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-15,2026-06-21,Remediated,90,37,No
+VULN-1131,Weak Password Policy,Critical,HR,Database,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2025-12-02,2025-12-08,Remediated,7,6,No
+VULN-1132,Missing Security Patch - OS,Medium,Product Engineering,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-10-08,2025-12-06,Remediated,60,59,No
+VULN-1133,Missing MFA on Admin Account,Medium,Product Engineering,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-18,2026-01-05,Remediated,60,18,No
+VULN-1134,SQL Injection Vulnerability,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-02,2026-03-13,Remediated,60,39,No
+VULN-1135,Missing MFA on Admin Account,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-05,,Open,30,,Yes
+VULN-1136,Cross-Site Scripting (XSS),Low,Customer Support,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-02-14,2026-05-01,Remediated,90,76,No
+VULN-1137,SQL Injection Vulnerability,Medium,Product Engineering,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-16,2026-02-03,Remediated,60,49,No
+VULN-1138,Unencrypted Data at Rest,Low,Sales & Marketing,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-03-14,,Open,90,,Yes
+VULN-1139,Unpatched Third-Party Library,Low,Product Engineering,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-28,2026-03-30,Remediated,90,61,No
+VULN-1140,Default Credentials in Use,Medium,IT Infrastructure,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-17,2026-01-24,Remediated,60,38,No
+VULN-1141,Missing Endpoint Protection,Medium,Customer Support,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-21,2025-12-18,Remediated,60,27,No
+VULN-1142,Default Credentials in Use,Medium,Sales & Marketing,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-08,,Open,60,,Yes
+VULN-1143,Missing Endpoint Protection,Medium,Customer Support,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-22,,Open,60,,Yes
+VULN-1144,Missing Endpoint Protection,Low,Sales & Marketing,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-13,2026-06-15,Remediated,90,63,No
+VULN-1145,Unpatched Third-Party Library,High,IT Infrastructure,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-05,2025-11-13,Remediated,30,8,No
+VULN-1146,Unpatched Third-Party Library,Low,HR,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-11-20,2026-02-24,Remediated,90,96,Yes
+VULN-1147,Weak Password Policy,High,Finance,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-24,2025-11-07,Remediated,30,14,No
+VULN-1148,Weak Password Policy,Medium,Finance,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-29,,Open,60,,Yes
+VULN-1149,Unencrypted Data at Rest,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-14,2026-04-24,Remediated,60,10,No
+VULN-1150,Expired SSL Certificate,Medium,HR,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-08,2026-03-10,Remediated,60,30,No
+VULN-1151,Open Port - Unnecessary Service,High,Customer Support,Cloud Workload,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-07-07,2026-07-26,Remediated,30,19,No
+VULN-1152,Outdated Software Version,Medium,IT Infrastructure,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-06,2026-04-02,Remediated,60,55,No
+VULN-1153,Outdated TLS Version,Medium,Customer Support,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-14,2026-05-03,Remediated,60,19,No
+VULN-1154,Excessive User Permissions,Critical,Customer Support,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-02-18,,Open,7,,Yes
+VULN-1155,Excessive User Permissions,Low,Finance,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-06-12,,Open,90,,No
+VULN-1156,Unpatched Third-Party Library,High,Customer Support,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-03-30,2026-04-24,Remediated,30,25,No
+VULN-1157,Misconfigured Firewall Rule,Medium,IT Infrastructure,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-10,,Open,60,,Yes
+VULN-1158,Default Credentials in Use,Critical,Customer Support,Cloud Workload,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-14,2026-05-31,Remediated,7,17,Yes
+VULN-1159,Expired SSL Certificate,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-29,,Open,30,,Yes
+VULN-1160,Open Port - Unnecessary Service,Low,Product Engineering,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-06-14,,Open,90,,No
+VULN-1161,Missing Endpoint Protection,Low,Customer Support,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-03-23,2026-06-29,Remediated,90,98,Yes
+VULN-1162,Default Credentials in Use,Low,IT Infrastructure,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-22,,Open,90,,Yes
+VULN-1163,Misconfigured Firewall Rule,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-08,2025-11-01,Remediated,30,24,No
+VULN-1164,Missing Security Patch - OS,Low,Customer Support,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-14,,Open,90,,Yes
+VULN-1165,SQL Injection Vulnerability,Critical,HR,Database,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-30,,Open,7,,Yes
+VULN-1166,Open Port - Unnecessary Service,Medium,Customer Support,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-22,2026-03-08,Remediated,60,45,No
+VULN-1167,Open Port - Unnecessary Service,High,Product Engineering,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-29,,Open,30,,Yes
+VULN-1168,Misconfigured Firewall Rule,High,Customer Support,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-19,2025-12-01,Remediated,30,12,No
+VULN-1169,Weak Password Policy,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-04,,Open,60,,No
+VULN-1170,Outdated TLS Version,Low,Customer Support,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-11-20,2025-12-26,Remediated,90,36,No
+VULN-1171,Missing Endpoint Protection,Medium,HR,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-20,,Open,60,,Yes
+VULN-1172,Default Credentials in Use,Medium,IT Infrastructure,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-07,,Open,60,,Yes
+VULN-1173,Missing Security Patch - OS,High,Customer Support,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-02-19,2026-03-06,Remediated,30,15,No
+VULN-1174,Excessive User Permissions,Low,Sales & Marketing,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-08-02,,Open,90,,No
+VULN-1175,Default Credentials in Use,Low,Finance,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-11-05,2025-12-05,Remediated,90,30,No
+VULN-1176,Weak Password Policy,High,Sales & Marketing,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-02,,Open,30,,Yes
+VULN-1177,Weak Password Policy,High,IT Infrastructure,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-12-29,,Open,30,,Yes
+VULN-1178,Unpatched Third-Party Library,Medium,Product Engineering,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-30,2026-02-08,Remediated,60,9,No
+VULN-1179,Cross-Site Scripting (XSS),Medium,IT Infrastructure,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-28,2025-12-31,Remediated,60,33,No
+VULN-1180,Misconfigured Firewall Rule,High,Sales & Marketing,Network Device,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-15,2026-07-13,Remediated,30,28,No
+VULN-1181,Missing MFA on Admin Account,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-05-23,2026-07-17,Remediated,60,55,No
+VULN-1182,Missing Security Patch - OS,Medium,IT Infrastructure,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-25,,Open,60,,Yes
+VULN-1183,Unpatched Third-Party Library,Critical,HR,Cloud Workload,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2025-12-15,2025-12-20,Remediated,7,5,No
+VULN-1184,Excessive User Permissions,Medium,Customer Support,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-08-02,2026-08-09,Remediated,60,7,No
+VULN-1185,Missing MFA on Admin Account,Medium,HR,Cloud Workload,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-10,2026-07-25,Remediated,60,15,No
+VULN-1186,Open Port - Unnecessary Service,Medium,HR,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-04-23,2026-06-05,Remediated,60,43,No
+VULN-1187,Missing Security Patch - OS,Critical,Product Engineering,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-05-31,,Open,7,,Yes
+VULN-1188,SQL Injection Vulnerability,Low,HR,Web Application,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-09,2026-06-20,Remediated,90,72,No
+VULN-1189,Excessive User Permissions,Medium,Product Engineering,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-02,,Open,60,,Yes
+VULN-1190,SQL Injection Vulnerability,Low,Finance,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-10-27,2026-01-09,Remediated,90,74,No
+VULN-1191,Missing Security Patch - OS,High,HR,Database,NIST CSF - DE.CM-8 (Vulnerability Scans),2026-06-04,2026-06-16,Remediated,30,12,No
+VULN-1192,Excessive User Permissions,Low,Sales & Marketing,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-01-24,,Open,90,,Yes
+VULN-1193,Missing Endpoint Protection,Critical,Customer Support,Network Device,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-07-13,,Open,7,,Yes
+VULN-1194,Default Credentials in Use,High,IT Infrastructure,Laptop,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-10-15,2025-10-26,Remediated,30,11,No
+VULN-1195,Missing Security Patch - OS,Medium,Customer Support,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-13,2026-02-12,Remediated,60,61,Yes
+VULN-1196,Unpatched Third-Party Library,Medium,HR,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-01-19,2026-03-30,Remediated,60,70,Yes
+VULN-1197,Outdated TLS Version,Critical,Customer Support,Server,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-08-02,,Open,7,,No
+VULN-1198,Open Port - Unnecessary Service,Medium,Finance,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-17,2026-03-16,Remediated,60,27,No
+VULN-1199,Outdated Software Version,High,Sales & Marketing,Web Application,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-28,2025-12-17,Remediated,30,19,No
+VULN-1200,Unencrypted Data at Rest,Critical,HR,Laptop,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-03-07,2026-03-08,Remediated,7,1,No
+VULN-1201,Unpatched Third-Party Library,Low,Product Engineering,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-12-10,2026-03-26,Remediated,90,106,Yes
+VULN-1202,Misconfigured Firewall Rule,Medium,HR,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-06,2026-01-29,Remediated,60,54,No
+VULN-1203,Missing Endpoint Protection,Low,HR,Database,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-04-22,2026-07-24,Remediated,90,93,Yes
+VULN-1204,Missing MFA on Admin Account,Medium,IT Infrastructure,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-05-08,2026-05-16,Remediated,60,8,No
+VULN-1205,Missing Security Patch - OS,Low,Product Engineering,Server,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-12-27,2026-02-12,Remediated,90,47,No
+VULN-1206,Unpatched Third-Party Library,Medium,HR,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-02-02,2026-04-13,Remediated,60,70,Yes
+VULN-1207,SQL Injection Vulnerability,Low,Finance,Network Device,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-03-20,2026-05-27,Remediated,90,68,No
+VULN-1208,Missing Endpoint Protection,Medium,Finance,Laptop,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-29,,Open,60,,Yes
+VULN-1209,Excessive User Permissions,High,Customer Support,Server,NIST CSF - DE.CM-8 (Vulnerability Scans),2025-11-22,2025-12-17,Remediated,30,25,No
+VULN-1210,Excessive User Permissions,Low,Sales & Marketing,Cloud Workload,NIST CSF - PR.MA-1 (Maintenance & Repair),2025-12-30,2026-03-13,Remediated,90,73,No
+VULN-1211,Default Credentials in Use,Medium,Customer Support,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-07-17,,Open,60,,No
+VULN-1212,Open Port - Unnecessary Service,Medium,Sales & Marketing,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-17,2026-02-06,Remediated,60,51,No
+VULN-1213,Default Credentials in Use,Medium,HR,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2026-03-30,2026-04-03,Remediated,60,4,No
+VULN-1214,Excessive User Permissions,Medium,Customer Support,Server,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-16,2025-12-22,Remediated,60,36,No
+VULN-1215,Outdated Software Version,Low,Sales & Marketing,Laptop,NIST CSF - PR.MA-1 (Maintenance & Repair),2026-05-19,2026-08-05,Remediated,90,78,No
+VULN-1216,Missing Endpoint Protection,Medium,HR,Web Application,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-01,,Open,60,,Yes
+VULN-1217,Outdated Software Version,Medium,Sales & Marketing,Database,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-11-13,2025-12-12,Remediated,60,29,No
+VULN-1218,Missing MFA on Admin Account,Medium,Product Engineering,Network Device,NIST CSF - ID.RA-1 (Asset Vulnerabilities Identified),2025-12-21,,Open,60,,Yes
+VULN-1219,Missing Security Patch - OS,Critical,Sales & Marketing,Web Application,NIST CSF - PR.IP-12 (Vulnerability Management Plan),2026-08-03,2026-08-06,Remediated,7,3,No
